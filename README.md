@@ -127,16 +127,6 @@ REACT_APP_INERTIA_DEV=false REACT_APP_INERTIA_BASE_URL=http://localhost:8000 npm
 For SwiftUI, run the **DemoApp** scheme; for Compose, the app is dev-mode-only as written —
 flip `dev` to `false` in `DemoRoot()` to play from `assets/`.
 
-## Prebuilt bundles
-
-The editor can install a build onto a simulator or emulator rather than you running it from
-an IDE. The helper scripts one directory up produce those artifacts:
-
-```bash
-../scripts/build_ios.sh       # simulator .app  → ~/Downloads
-../scripts/build_android.sh   # debug .apk      → ~/InertiaStorage
-```
-
 ## Troubleshooting
 
 - **The app runs but the editor's tree is empty.** The app is not connected. Check the app
