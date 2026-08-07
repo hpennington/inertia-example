@@ -78,8 +78,9 @@ cd InertiaDemoCompose/DemoApp
 ```
 
 Launch it from the emulator's launcher (or `adb shell am start -n
-com.inertiagraphics.demoapp/.MainActivity`). `MainActivity.kt` hardcodes `dev = true` and
-`baseURL = "ws://127.0.0.1:8070"`, so the debug build always looks for the editor.
+com.inertiagraphics.demoapp/.MainActivity`). `MainActivity.kt` hardcodes `dev = true`, so
+the debug build always looks for the editor — at `ws://127.0.0.1:8070`, which the runtime
+dials on its own rather than taking from the app.
 
 Note `settings.gradle.kts` has a commented-out `includeBuild` that swaps the published
 JitPack artifact for `../../../runtime-compose`. Uncomment it when you are changing the
@@ -134,7 +135,9 @@ flip `dev` to `false` in `DemoRoot()` to play from `assets/`.
   port 8070.
 - **Compose connects on a device but not the emulator (or vice versa).** `127.0.0.1:8070`
   relies on the reverse tunnel; the stock emulator's route to the host is `10.0.2.2`. Both
-  are allowed in `network_security_config.xml` — swap the `baseURL` if the tunnel is not up.
+  are allowed in `network_security_config.xml` — call
+  `WebSocketClient.shared.setEndpoint(host = "10.0.2.2")` before the container composes if
+  the tunnel is not up.
 - **Motion looks different between runtimes.** Expected. SwiftUI fits a cubic spline across
   the whole track and can overshoot a keyframe; Compose and React solve each segment with a
   cubic ease-in-out and never do. The poses *at* keyframes are identical.

@@ -90,8 +90,7 @@ private fun DemoRoot() {
     InertiaContainer(
         dev = true,
         id = "animation",
-        hierarchyId = "animation_$selectedTab",
-        baseURL = "ws://127.0.0.1:8070"
+        hierarchyId = "animation_$selectedTab"
     ) {
         DemoApp(
             themeIndex = themeIndex,
