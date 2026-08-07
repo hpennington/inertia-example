@@ -1,0 +1,39 @@
+/* The InertiaContainer fills the box it is given, and a `translate` of 1 crosses
+   that box — so the chain from the viewport down to it needs a height, or the
+   container falls back to hugging its content and a vertical translation
+   resolves against a different rectangle here than it does on iOS and Android. */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* The only clip anything in this app draws against. A shape authored past the
+   edge of the card it backs is meant to be drawn unclipped — its coordinates
+   are multiples of the actionable, so reaching three cards wide is authored as
+   `3` — and any ancestor with an `overflow` other than `visible` cuts the
+   shape canvas at that ancestor's box. Kept up here at the document, so an
+   oversized backdrop is stopped by the window rather than by the card, which
+   is where the SwiftUI runtime lands too.
+
+   `x` only: `hidden` on one axis makes the other compute to `auto` rather than
+   `visible`, so the page still scrolls vertically — it just cannot be dragged
+   sideways by a shape hanging off the edge. */
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

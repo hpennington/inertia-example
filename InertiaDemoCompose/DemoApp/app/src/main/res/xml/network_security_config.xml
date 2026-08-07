@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- The editor speaks ws://, and cleartext is denied by default from
+         targetSdk 28 on, so every host the app may dial it at has to be listed.
+         127.0.0.1 reaches the editor over `adb reverse tcp:8070 tcp:8070`;
+         10.0.2.2 is the stock emulator's route to the host. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">127.0.0.1</domain>
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">10.0.2.2</domain>
+        <domain includeSubdomains="true">75.75.75.75</domain>
+        <domain includeSubdomains="true">192.168.64.1</domain>
+    </domain-config>
+</network-security-config>
