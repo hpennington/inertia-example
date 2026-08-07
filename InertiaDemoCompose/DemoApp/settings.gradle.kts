@@ -32,10 +32,11 @@ include(":app")
 // format is released: the editor speaks MessagePack now, and v1.0.9 still
 // speaks JSON — which the editor reads as one integer followed by a frame's
 // worth of trailing bytes.
-includeBuild("../../../runtime-compose/inertia-compose") {
-    dependencySubstitution {
-        substitute(module("com.github.hpennington:inertia-compose"))
-            .using(project(":lib"))
-    }
-}
+
+// includeBuild("../../../runtime-compose/inertia-compose") {
+//     dependencySubstitution {
+//         substitute(module("com.github.hpennington:inertia-compose"))
+//             .using(project(":lib"))
+//     }
+// }
  

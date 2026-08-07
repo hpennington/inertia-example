@@ -2,9 +2,6 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$/../../.." vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../../../runtime-compose/inertia-compose" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../../../runtime-swift/Inertia" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../../../runtime-web/inertia-base" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../../../runtime-web/inertia-react" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../.." vcs="Git" />
   </component>
 </project>
