@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -23,7 +23,7 @@
 		F8DB1C1E2E5FDA9A00C8E09C /* landing_image_2.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = F827B7322D1E49D700A8A27A /* landing_image_2.jpeg */; };
 		F8DB1C212E5FDA9A00C8E09C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F86317EF2C66DF06001DEE60 /* Assets.xcassets */; };
 		F8DC9BBA3017C1F00008E728 /* Inertia in Frameworks */ = {isa = PBXBuildFile; productRef = F8DC9BB93017C1F00008E728 /* Inertia */; };
-		F8E354263026712F003EBFEC /* Inertia in Frameworks */ = {isa = PBXBuildFile; productRef = F8E354253026712F003EBFEC /* Inertia */; };
+		F8F1957E302AC5F500F503F7 /* Inertia in Frameworks */ = {isa = PBXBuildFile; productRef = F8F1957D302AC5F500F503F7 /* Inertia */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -52,7 +52,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F8E354263026712F003EBFEC /* Inertia in Frameworks */,
+				F8F1957E302AC5F500F503F7 /* Inertia in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -146,7 +146,7 @@
 			packageProductDependencies = (
 				F8DB1C132E5FDA9A00C8E09C /* Inertia */,
 				F8D0C9412E74CA9600897C9E /* Inertia */,
-				F8E354253026712F003EBFEC /* Inertia */,
+				F8F1957D302AC5F500F503F7 /* Inertia */,
 			);
 			productName = InertiaDemo;
 			productReference = F8DB1C252E5FDA9A00C8E09C /* DemoApp.app */;
@@ -172,7 +172,7 @@
 			);
 			mainGroup = F86317DF2C66DF05001DEE60;
 			packageReferences = (
-				F8E354243026712F003EBFEC /* XCRemoteSwiftPackageReference "Inertia" */,
+				F8F1957C302AC5F500F503F7 /* XCLocalSwiftPackageReference "../../runtime-swift/Inertia" */,
 			);
 			productRefGroup = F86317E92C66DF05001DEE60 /* Products */;
 			projectDirPath = "";
@@ -547,16 +547,12 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		F8E354243026712F003EBFEC /* XCRemoteSwiftPackageReference "Inertia" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "git@github.com:hpennington/Inertia.git";
-			requirement = {
-				branch = main;
-				kind = branch;
-			};
+/* Begin XCLocalSwiftPackageReference section */
+		F8F1957C302AC5F500F503F7 /* XCLocalSwiftPackageReference "../../runtime-swift/Inertia" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../runtime-swift/Inertia";
 		};
-/* End XCRemoteSwiftPackageReference section */
+/* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		F8D0C9412E74CA9600897C9E /* Inertia */ = {
@@ -571,9 +567,8 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = Inertia;
 		};
-		F8E354253026712F003EBFEC /* Inertia */ = {
+		F8F1957D302AC5F500F503F7 /* Inertia */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = F8E354243026712F003EBFEC /* XCRemoteSwiftPackageReference "Inertia" */;
 			productName = Inertia;
 		};
 /* End XCSwiftPackageProductDependency section */

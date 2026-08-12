@@ -1,15 +1,6 @@
 {
-  "originHash" : "981cc6c78d89480335f664a897aa8a234d15a6c37278bdf57ed226918ea80f2d",
+  "originHash" : "d0fec6df827b366b59176bc29e481115e2faa7f6f651d6c3caf7867beb907a65",
   "pins" : [
-    {
-      "identity" : "inertia",
-      "kind" : "remoteSourceControl",
-      "location" : "git@github.com:hpennington/Inertia.git",
-      "state" : {
-        "branch" : "main",
-        "revision" : "442701f1f797de84b66f353b80215ad8738376d5"
-      }
-    },
     {
       "identity" : "msgpack-swift",
       "kind" : "remoteSourceControl",
